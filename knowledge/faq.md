@@ -93,3 +93,12 @@ Tekan tombol "Hubungi Penjual" di Home atau Profile (membuka WhatsApp). Bisa jug
 ## Pertanyaan di luar informasi ini
 Jika pertanyaan tidak ada jawabannya di dokumen ini, jangan menebak.
 Jawab bahwa Anda belum punya informasinya, lalu arahkan pengguna ke tombol "Hubungi Penjual".
+
+## Apakah ada layanan antar atau delivery?
+Tidak ada. Yap Coffee tidak menyediakan layanan antar, pengiriman, maupun delivery lewat ojek online. Pesanan harus diambil sendiri oleh pembeli.
+
+## Di mana pesanan diambil?
+Pembeli harus datang langsung mengambil pesanan ke titik pengambilan yang sudah ditentukan. Lokasi, tanggal, dan jam pengambilan dipilih saat memesan dan bisa dilihat di detail pesanan.
+
+## Bisakah pesanan diantar ke rumah atau alamat saya?
+Tidak bisa. Karena tidak ada layanan antar, pesanan tidak dapat dikirim ke alamat pembeli. Pembeli datang ke titik pengambilan sesuai jadwal pre-order yang dipilih.
